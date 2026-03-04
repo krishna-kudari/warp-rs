@@ -1,0 +1,18 @@
+[package]
+name = "warp-rs"
+version = "0.1.0"
+edition = "2021"
+description = "A Warp-inspired terminal with AI command suggestions"
+
+[[bin]]
+name = "warp-rs"
+path = "src/main.rs"
+
+[dependencies]
+ratatui        = "0.28"
+crossterm      = "0.28"
+tokio          = { version = "1", features = ["full"] }
+reqwest        = { version = "0.12", features = ["json", "rustls-tls"], default-features = false }
+serde          = { version = "1", features = ["derive"] }
+serde_json     = "1"
+color-eyre     = "0.6"
